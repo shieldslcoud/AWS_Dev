@@ -1,0 +1,5 @@
+{
+  "envName": "devops-dev-02",
+  "instanceType": "t3.micro",
+  "requestedBy": "DevOps_dev"
+}
